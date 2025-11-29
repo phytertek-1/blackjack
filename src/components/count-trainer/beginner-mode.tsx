@@ -69,10 +69,7 @@ export function BeginnerMode() {
 
       {currentHand.length === 0 ? (
         <div className="text-center py-12">
-          <p
-            className="mb-4"
-            style={{ color: "var(--theme-text-secondary)" }}
-          >
+          <p className="mb-4" style={{ color: "var(--theme-text-secondary)" }}>
             Ready to start practicing hand counting?
           </p>
           <Button
@@ -97,7 +94,11 @@ export function BeginnerMode() {
           >
             <div className="flex flex-wrap justify-center gap-3 mb-4">
               {currentHand.map((card, index) => (
-                <CardMeisterCard key={`${card.suit}-${card.rank}-${index}`} card={card} size="lg" />
+                <CardMeisterCard
+                  key={`${card.suit}-${card.rank}-${index}`}
+                  card={card}
+                  size="lg"
+                />
               ))}
             </div>
 

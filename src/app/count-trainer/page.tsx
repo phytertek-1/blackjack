@@ -22,7 +22,13 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { ArrowLeft, RotateCcw, DollarSign, Trophy, Palette } from "lucide-react";
+import {
+  ArrowLeft,
+  RotateCcw,
+  DollarSign,
+  Trophy,
+  Palette,
+} from "lucide-react";
 
 export default function CountTrainerPage() {
   const router = useRouter();
@@ -328,7 +334,10 @@ export default function CountTrainerPage() {
           <div className="py-4 space-y-6">
             {/* Card Appearance Section */}
             <div className="space-y-4">
-              <h3 className="text-sm font-medium" style={{ color: "var(--theme-text-primary)" }}>
+              <h3
+                className="text-sm font-medium"
+                style={{ color: "var(--theme-text-primary)" }}
+              >
                 Card Appearance
               </h3>
               <CardStockSelector />
@@ -337,7 +346,10 @@ export default function CountTrainerPage() {
 
             {/* Table Theme Section */}
             <div className="space-y-4">
-              <h3 className="text-sm font-medium" style={{ color: "var(--theme-text-primary)" }}>
+              <h3
+                className="text-sm font-medium"
+                style={{ color: "var(--theme-text-primary)" }}
+              >
                 Table Theme
               </h3>
               <ThemeSelector />

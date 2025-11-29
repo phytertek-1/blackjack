@@ -56,7 +56,10 @@ export function ShoeDisplay({
     <div
       className="fixed right-4 top-1/2 -translate-y-1/2 z-20"
       data-shoe-display="true"
-      style={{ transform: `translateY(-50%) scale(${cardScale / 100})`, transformOrigin: "center" }}
+      style={{
+        transform: `translateY(-50%) scale(${cardScale / 100})`,
+        transformOrigin: "center",
+      }}
     >
       <div className="flex flex-col items-center gap-2">
         {/* Shoe label */}

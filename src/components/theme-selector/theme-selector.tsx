@@ -39,7 +39,12 @@ export function ThemeSelector({ compact = false }: ThemeSelectorProps) {
               )}
             >
               {/* Theme preview */}
-              <div className={cn("mb-2 rounded-md overflow-hidden border border-gray-700", compact ? "h-16" : "h-24")}>
+              <div
+                className={cn(
+                  "mb-2 rounded-md overflow-hidden border border-gray-700",
+                  compact ? "h-16" : "h-24",
+                )}
+              >
                 {/* Table felt preview */}
                 <div
                   className={cn(compact ? "h-10" : "h-16")}
@@ -49,21 +54,33 @@ export function ThemeSelector({ compact = false }: ThemeSelectorProps) {
                 />
                 {/* Accent bar */}
                 <div
-                  className={cn("flex items-center justify-center gap-2", compact ? "h-6" : "h-8")}
+                  className={cn(
+                    "flex items-center justify-center gap-2",
+                    compact ? "h-6" : "h-8",
+                  )}
                   style={{
                     background: availableTheme.colors.dashboardCard,
                   }}
                 >
                   <div
-                    className={cn("rounded-full", compact ? "w-3 h-3" : "w-4 h-4")}
+                    className={cn(
+                      "rounded-full",
+                      compact ? "w-3 h-3" : "w-4 h-4",
+                    )}
                     style={{ background: availableTheme.colors.primary }}
                   />
                   <div
-                    className={cn("rounded-full", compact ? "w-3 h-3" : "w-4 h-4")}
+                    className={cn(
+                      "rounded-full",
+                      compact ? "w-3 h-3" : "w-4 h-4",
+                    )}
                     style={{ background: availableTheme.colors.accent }}
                   />
                   <div
-                    className={cn("rounded-full", compact ? "w-3 h-3" : "w-4 h-4")}
+                    className={cn(
+                      "rounded-full",
+                      compact ? "w-3 h-3" : "w-4 h-4",
+                    )}
                     style={{ background: availableTheme.colors.secondary }}
                   />
                 </div>
@@ -71,7 +88,12 @@ export function ThemeSelector({ compact = false }: ThemeSelectorProps) {
 
               {/* Theme name and description */}
               <div className="text-left">
-                <div className={cn("font-semibold text-[var(--theme-text-primary)] flex items-center justify-between", compact ? "text-sm" : "")}>
+                <div
+                  className={cn(
+                    "font-semibold text-[var(--theme-text-primary)] flex items-center justify-between",
+                    compact ? "text-sm" : "",
+                  )}
+                >
                   {availableTheme.name}
                   {theme.id === availableTheme.id && (
                     <Check
@@ -91,7 +113,12 @@ export function ThemeSelector({ compact = false }: ThemeSelectorProps) {
         </div>
 
         {theme.isCustom && (
-          <div className={cn("p-3 rounded-md bg-[var(--theme-primary)]/10 border border-[var(--theme-primary)]/30", compact ? "mt-3" : "mt-4")}>
+          <div
+            className={cn(
+              "p-3 rounded-md bg-[var(--theme-primary)]/10 border border-[var(--theme-primary)]/30",
+              compact ? "mt-3" : "mt-4",
+            )}
+          >
             <p className="text-sm text-[var(--theme-text-secondary)]">
               You are using a custom theme: <strong>{theme.name}</strong>
             </p>

@@ -7,7 +7,13 @@ import { CardStockSelector } from "@/components/card-stock-selector";
 import { Button } from "@/components/ui/button";
 import { Card as CardUI } from "@/components/ui/card";
 import { Plus, Minus, Shuffle, Trash2 } from "lucide-react";
-import { SUITS, RANKS, type Card, type Suit, type Rank } from "@/modules/game/cards";
+import {
+  SUITS,
+  RANKS,
+  type Card,
+  type Suit,
+  type Rank,
+} from "@/modules/game/cards";
 
 export default function CardPreviewPage() {
   const [hand, setHand] = useState<Card[]>([
@@ -72,7 +78,10 @@ export default function CardPreviewPage() {
                   No cards in hand. Add some cards to get started!
                 </p>
               ) : (
-                <div className="relative inline-flex items-center" style={{ paddingRight: "90px" }}>
+                <div
+                  className="relative inline-flex items-center"
+                  style={{ paddingRight: "90px" }}
+                >
                   {hand.map((card, index) => (
                     <div
                       key={index}
@@ -108,7 +117,10 @@ export default function CardPreviewPage() {
               ) : (
                 <div className="space-y-6">
                   {hand.map((card, index) => (
-                    <div key={index} className="flex items-center gap-8 justify-center flex-wrap">
+                    <div
+                      key={index}
+                      className="flex items-center gap-8 justify-center flex-wrap"
+                    >
                       <div className="flex flex-col items-center gap-2">
                         <CardMeisterCard
                           card={card}
