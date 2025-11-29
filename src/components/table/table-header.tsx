@@ -75,8 +75,12 @@ export function TableHeader({
               (Training Mode)
             </div>
           ) : (
-            <div className="text-xs font-medium" style={{ color: sessionBalanceColor }}>
-              Session: {sessionBalance >= 0 ? "+" : ""}${Math.abs(sessionBalance).toFixed(2)}
+            <div
+              className="text-xs font-medium"
+              style={{ color: sessionBalanceColor }}
+            >
+              Session: {sessionBalance >= 0 ? "+" : ""}$
+              {Math.abs(sessionBalance).toFixed(2)}
             </div>
           )}
         </div>

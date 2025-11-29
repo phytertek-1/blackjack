@@ -25,16 +25,21 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const umamiUrl = process.env.NEXT_PUBLIC_UMAMI_URL;
+  const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Script
-          src="https://umami.phytertek.com/script.js"
-          data-website-id="d0f46add-40ca-4906-b251-4216bd2130a8"
-          strategy="afterInteractive"
-        />
+        {umamiUrl && umamiWebsiteId && (
+          <Script
+            src={umamiUrl}
+            data-website-id={umamiWebsiteId}
+            strategy="afterInteractive"
+          />
+        )}
         <ThemeInitializer />
         {children}
       </body>

@@ -118,7 +118,10 @@ export function UserDashboard({
             >
               ♠ 21 ♠
             </h1>
-            <p className="text-sm" style={{ color: "var(--theme-text-secondary)" }}>
+            <p
+              className="text-sm"
+              style={{ color: "var(--theme-text-secondary)" }}
+            >
               Welcome back, {user.name}!
             </p>
           </div>

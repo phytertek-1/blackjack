@@ -78,11 +78,9 @@ export default function ShoePreviewPage() {
 
               {/* Shoe */}
               <div className="flex flex-col items-center gap-2">
-                {
-                  /* <div className="text-xs font-medium text-[var(--theme-text-muted)]">
+                {/* <div className="text-xs font-medium text-[var(--theme-text-muted)]">
                   Shoe
-                </div> */
-                }
+                </div> */}
                 <div className="relative h-[400px] w-[120px] flex items-center justify-center">
                   <div className="[&>div]:!static [&>div]:!transform-none">
                     <ShoeDisplay
@@ -113,8 +111,7 @@ export default function ShoePreviewPage() {
                   Number of Decks
                 </Label>
                 <span className="text-sm text-[var(--theme-text-muted)]">
-                  {numDecks} {numDecks === 1 ? "deck" : "decks"} ({totalCards}
-                  {" "}
+                  {numDecks} {numDecks === 1 ? "deck" : "decks"} ({totalCards}{" "}
                   cards)
                 </span>
               </div>
@@ -149,8 +146,8 @@ export default function ShoePreviewPage() {
                   Cards Dealt
                 </Label>
                 <span className="text-sm text-[var(--theme-text-muted)]">
-                  {cardsDealt} / {totalCards}{" "}
-                  cards ({((cardsDealt / totalCards) * 100).toFixed(1)}%)
+                  {cardsDealt} / {totalCards} cards (
+                  {((cardsDealt / totalCards) * 100).toFixed(1)}%)
                 </span>
               </div>
               <Slider
@@ -174,9 +171,8 @@ export default function ShoePreviewPage() {
                   Cut Card Position
                 </Label>
                 <span className="text-sm text-[var(--theme-text-muted)]">
-                  {cutCardPosition}{" "}
-                  cards from end ({((cutCardPosition / totalCards) * 100)
-                    .toFixed(1)}%)
+                  {cutCardPosition} cards from end (
+                  {((cutCardPosition / totalCards) * 100).toFixed(1)}%)
                 </span>
               </div>
               <Slider

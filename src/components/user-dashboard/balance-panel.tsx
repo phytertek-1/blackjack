@@ -87,7 +87,10 @@ export function BalancePanel({
       }}
     >
       <CardHeader className="pb-3">
-        <CardTitle className="text-base" style={{ color: "var(--theme-accent)" }}>
+        <CardTitle
+          className="text-base"
+          style={{ color: "var(--theme-accent)" }}
+        >
           Your Balance
         </CardTitle>
       </CardHeader>
@@ -208,9 +211,7 @@ export function BalancePanel({
             <p style={{ color: "var(--theme-text-muted)" }}>
               Current table rules:
             </p>
-            <p
-              style={{ color: "var(--theme-text-primary)" }}
-            >
+            <p style={{ color: "var(--theme-text-primary)" }}>
               {formatRules(currentRules)}
             </p>
             <p style={{ color: "var(--theme-accent)" }}>

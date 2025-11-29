@@ -340,7 +340,9 @@ export const useCountTrainerStore = create<CountTrainerStore>()(
 
           const actualRunningCount = state.runningCount;
           const decksRemaining = state.shoe.remainingCards / 52;
-          const actualTrueCount = Math.round(actualRunningCount / decksRemaining);
+          const actualTrueCount = Math.round(
+            actualRunningCount / decksRemaining,
+          );
 
           const runningCorrect = runningCount === actualRunningCount;
           const trueCorrect = trueCount === actualTrueCount;
